@@ -1,0 +1,21 @@
+{
+  "sensitive_directories": [
+    "/home/sree/secure-file-transfer-monitor/test_files/sensitive",
+    "/media",
+    "/mnt"
+  ],
+  "restricted_extensions": [
+    ".pdf",
+    ".docx",
+    ".xlsx",
+    ".csv",
+    ".zip"
+  ],
+  "allowed_destinations": [
+    "/home/sree/secure-file-transfer-monitor/test_files/normal"
+  ],
+  "monitoring_rules": {
+    "bulk_transfer_threshold": 5,
+    "bulk_time_window_seconds": 60
+  }
+}
